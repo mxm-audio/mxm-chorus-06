@@ -8,8 +8,7 @@ The nice-plug shell for **mxm-chorus-06**: the JUNO-106’s bucket-brigade choru
 CLAP audio effect, unlocked. Identity, the five parameters (four controls and Rate's tempo sync),
 presets, the two layouts and the wrapper's own rules — activity, Off, parking, the tail. The DSP is
 [`crates/mxm-poly-06-dsp`](https://github.com/mxm-audio/mxm-poly-06/blob/main/crates/mxm-poly-06-dsp/AGENTS.md)'s `chorus` module, **depended
-on in place**; the plan that shaped this is `plans/plan-mxm-chorus-06.md` (`plans/plan-mxm-chorus-06.md` in the private archive),
-under `plans/plan-mxm-fx-collection.md` (`plans/plan-mxm-fx-collection.md` in the private archive).
+on in place**.
 
 Shared conventions — nice-plug's API, the preset rules, `process()` realtime rules, the editor
 contract — live in the parent and are not restated here. This doc holds what is **local to this
